@@ -19,6 +19,8 @@ In this lesson, we will explore several sorting algorithms, starting with the si
 straightforward and serve as an excellent introduction to sorting concepts, although they are generally less efficient
 than more advanced sorting algorithms.
 
+### How Bubble Sort Works
+
 One of the basic sorting algorithms we'll discuss is Bubble Sort. Here's how it works:
 
 1. **Initialize Pointers**: Start by pointing to the first two consecutive elements in the array.
