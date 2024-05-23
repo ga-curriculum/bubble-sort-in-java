@@ -121,7 +121,7 @@ and its disadvantages are least detrimental.
 
 Here’s what the implementation of a bubble sort looks like in Java:
 
-### BubbleSort Definition
+### Bubble Sort Definition
 
 ```java
 public class BubbleSort {
