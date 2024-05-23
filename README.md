@@ -22,15 +22,15 @@ than more advanced sorting algorithms.
 One of the basic sorting algorithms we'll discuss is Bubble Sort. Here's how it works:
 
 1. **Initialize Pointers**: Start by pointing to the first two consecutive elements in the array.
-2. Compare and Swap: Compare these two elements:
+2. **Compare and Swap**: Compare these two elements:
     - If the left element is greater than the right element (i.e., they are out of order), swap them.
     - If they are in the correct order, no action is required for this step.
-3. Move Pointers: Shift the pointers one position to the right to compare the next pair of consecutive elements.
-4. Repeat: Continue repeating steps `1` through `3` for each pair of elements until the end of the array is reached.
-   This completes one full pass through the array.
-5. Reset and Iterate: After completing one pass, reset the pointers to the first two elements of the array and start
+3. **Move Pointers**: Shift the pointers one position to the right to compare the next pair of consecutive elements.
+4. **Repeat**: Continue repeating steps `1` through `3` for each pair of elements until the end of the array is reached.
+    - This completes one full pass through the array.
+5. **Reset and Iterate**: After completing one pass, reset the pointers to the first two elements of the array and start
    another pass. Repeat the process for multiple passes through the array.
-6. Termination Condition: Continue performing these passes until a complete pass is made without any swaps. This
+6. **Termination Condition**: Continue performing these passes until a complete pass is made without any swaps. This
    indicates that the array is fully sorted, and no further passes are necessary.
 
 This methodical approach to Bubble Sort ensures a clear understanding of the algorithm and its implementation. As we
