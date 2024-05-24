@@ -1,25 +1,32 @@
 # ![](https://ga-dash.s3.amazonaws.com/production/assets/logo-9f88ae6c9c3871690e33280fcf557f33.png) Understanding Bubble Sort
+# Bubble Sort Course
 
-| Title       | Type   | Duration | Author               |
-|-------------|--------|----------|----------------------|
-| Bubble Sort | Lesson | 1:00     | Suresh Melvin Sigera |
+## Introduction
+
+Sorting algorithms are a fundamental topic in computer science, with numerous variations developed over the years. These
+algorithms address a common challenge: sorting an unsorted array into ascending order. In this lesson, we will explore several sorting algorithms, starting with the simpler ones. These "simple sorts" are straightforward and serve as an excellent introduction to sorting concepts, although they are generally less efficient
+than more advanced sorting algorithms.
 
 ## Learning Objectives
 
 By the end of this lesson, students will be able to:
 
-- Explain how the bubble sort works
+- Understand the operational mechanics of Bubble Sort and how it repeatedly traverses the array to sort elements.
+- Identify the advantages of using Bubble Sort for small data sets, including efficiency, ease of implementation, memory efficiency, and stability.
+- Recognize the disadvantages of Bubble Sort, such as its time inefficiency and scalability issues for large data sets.
+- Implement Bubble Sort in Java, understanding the step-by-step process of comparing and swapping elements.
+- Apply knowledge of Bubble Sort to make informed decisions about its use in different scenarios, balancing its simplicity and performance constraints.
 
-### Bubble Sort
+## Table of Contents
 
-Sorting algorithms are a fundamental topic in computer science, with numerous variations developed over the years. These
-algorithms address a common challenge: sorting an unsorted array into ascending order.
+1. [Introduction](#introduction)
+2. [How Bubble Sort Works](#how-bubble-sort-works)
+3. [Advantages](#advantages)
+4. [Disadvantages](#disadvantages)
+5. [Implementation in Java](#implementation-in-java)
+6. [Summary and Key Takeaways](#summary-and-key-takeaways)
 
-In this lesson, we will explore several sorting algorithms, starting with the simpler ones. These "simple sorts" are
-straightforward and serve as an excellent introduction to sorting concepts, although they are generally less efficient
-than more advanced sorting algorithms.
-
-### How Bubble Sort Works
+## How Bubble Sort Works
 
 One of the basic sorting algorithms we'll discuss is Bubble Sort. Here's how it works:
 
