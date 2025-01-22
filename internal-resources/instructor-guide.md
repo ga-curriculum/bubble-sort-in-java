@@ -3,12 +3,42 @@
   <span class="subhead">Instructor Guide</span>
 </h1>
 
-tktk Information to help instructors deliver this content should be added here. This file should not be removed, even if there is no content to place here immediately, and the following content should be retained regardless of how much content is in this file.
+## Solution for independent practice
+```java
+public class BubbleSortAssignment {
 
----
+    public static void bubbleSort(int[] heights) {
+        int n = heights.length;
+        for (int i = 0; i < n - 1; i++) {
+            boolean swapped = false;
 
-🏗️ **Under Construction**
+            for (int j = 0; j < n - i - 1; j++) {
+                if (heights[j] > heights[j + 1]) {
+                    int temp = heights[j];
+                    heights[j] = heights[j + 1];
+                    heights[j + 1] = temp;
+                    swapped = true;
+                }
+            }
 
-We are constantly working to improve our resources for instructors and students.
+            if (!swapped) break;
+        }
+    }
 
-**Have something to contribute to this Instructor Guide?** [Let us know](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/module-feedback.html).
+    public static void main(String[] args) {
+        int[] studentHeights = {160, 170, 150, 155, 165};
+
+        System.out.println("Original Heights:");
+        for (int height : studentHeights) {
+            System.out.print(height + " ");
+        }
+
+        bubbleSort(studentHeights);
+
+        System.out.println("\n\nSorted Heights:");
+        for (int height : studentHeights) {
+            System.out.print(height + " ");
+        }
+    }
+}
+```

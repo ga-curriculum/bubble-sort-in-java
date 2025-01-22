@@ -55,3 +55,9 @@ public class BubbleSort {
     }
 }
 ```
+
+## Independent practice
+Write a Java program to sort the heights of students in a class using Bubble Sort.
+
+- **Input**: Array of student heights in centimeters.
+- **Output**: Sorted heights in ascending order.
