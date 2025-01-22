@@ -8,6 +8,8 @@
 ## Introduction to bubble sort
 Bubble Sort is a simple comparison-based sorting algorithm. It works by repeatedly stepping through the array, comparing adjacent elements, and swapping them if they are in the wrong order. Each run through the list, from start to finish, is known as a pass. The bubble sort continues until a pass is made where no values have been swapped. At this point, the list is sorted.
 
+![Pictorial representation of a bubble sort algorithm on a sequence of five numbers](./assets/BubbleSort.png)
+
 ### Characteristics of bubble sort
 - **Comparison-based**: It compares adjacent elements repeatedly.
 - **In-place**: It does not require extra memory. Sorting is done within the array.
