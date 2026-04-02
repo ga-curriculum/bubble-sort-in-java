@@ -30,9 +30,9 @@ Bubble sort is the simplest of all sorting algorithms. The name bubble sort come
 
 ### Course landing pages
 
-- [JCD - Java Career Development Program](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/bubble-sort-in-java/canvas-landing-pages/jcd.html)
-- [JSC - Java Short Course](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/bubble-sort-in-java/canvas-landing-pages/jsc.html)
-- [Fallback](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/bubble-sort-in-java/canvas-landing-pages/fallback.html)
+- [JCD - Java Career Development Program](https://ga-curriculum.github.io/bubble-sort-in-java/canvas-landing-pages/jcd.html)
+- [JSC - Java Short Course](https://ga-curriculum.github.io/bubble-sort-in-java/canvas-landing-pages/jsc.html)
+- [Fallback](https://ga-curriculum.github.io/bubble-sort-in-java/canvas-landing-pages/fallback.html)
 
 
 ### Resources
@@ -45,4 +45,4 @@ Bubble sort is the simplest of all sorting algorithms. The name bubble sort come
 
 ---
 
-**Find a 👾 bug 👾 or have suggestions? [Let us know](https://pages.git.generalassemb.ly/modular-curriculum-all-courses/universal-resources-internal/module-feedback.html)!**
+**Find a 👾 bug 👾 or have suggestions? [Let us know](https://ga-curriculum.github.io/universal-resources-internal/module-feedback.html)!**
